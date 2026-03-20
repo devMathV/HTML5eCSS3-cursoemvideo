@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Grid Layout Simples</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        div#container {
+            width: 100vw;
+            height: 100vh;
+            display: grid;
+            grid-template: 100px 50px 1fr 50px / 1fr 820px 200px 1fr;
+            gap: 5px;
+            text-align: center;
+        }
+
+        #topo {
+            grid-area: 1 / 1 / span 1 / -1;
+            border: 2px solid black;
+        }
+
+        #menu {
+            grid-area: 2 / 1 / span 1 / -1;
+            border: 2px solid black;
+        }
+
+        #principal {
+            grid-area: 3 / 2 / span 1 / span 1;
+            border: 2px solid black;
+        }
+
+        #secundario {
+            grid-area: 3 / -3 / span 1 / span 1;
+            border: 2px solid black;
+        }
+
+        #rodape {
+            grid-area: 4 / 1 / span 1 / -1;
+            border: 2px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <p id="topo">topo</p>
+        <p id="menu">menu</p>
+        <p id="principal">principal</p>
+        <p id="secundario">secundario</p>
+        <p id="rodape">rodape</p>
+    </div>
+</body>
+</html>

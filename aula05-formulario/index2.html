@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários 2</title>
+</head>
+<body>
+    <form action="script.js" autocomplete="on" method="POST">
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <p>
+                <label for="inome">Digite seu nome:</label>
+                <input type="text" name="nome" id="inome" required placeholder="Digite seu nome completo" autocomplete="name">
+            </p>
+            <p>
+                <label for="iemail">Digite seu melhor email:</label>
+                <input type="email" name="email" id="iemail" required placeholder="Digite seu email" autocomplete="email">
+            </p>
+            <p>
+                <label for="itelefone">Digite seu telefone:</label>
+                <input type="tel" name="telefone" id="itelefone" required placeholder="(XX)XXXX-XXXX" pattern="^\(\d{2}\)\d{4,5}-\d{4}$" autocomplete="tel">
+            </p>
+            <p>Informe seu gênero:</p>
+            <p>
+                <input type="radio" name="sexo" id="sexofeminino" value="F">
+                    <label for="sexofeminino">Feminino</label>
+                <input type="radio" name="sexo" id="sexomasculino" value="M">
+                    <label for="sexomasculino">Masculino</label>
+                <input type="radio" name="sexo" id="outro" value="X">
+                    <label for="outro">Outro</label>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Gostos Pessoais</legend>
+            <p>Qual seu esporte favorito? (Pode ser mais de um)</p>
+            <input type="checkbox" name="basquete" id="ibasquete"> 
+                <label for="ibasquete">Basquete</label><br>
+
+            <input type="checkbox" name="futebol" id="ifutebol"> 
+                <label for="ifutebol">Futebol</label><br>
+
+            <input type="checkbox" name="tenis" id="itenis"> 
+                <label for="itenis">Tênis</label><br>
+
+            <input type="checkbox" name="volei" id="ivolei"> 
+                <label for="ivolei">Vôlei</label><br>
+
+            <!-- Retorna a cor em Hexadecimal -->
+            <p>
+                <label for="icor">Informe sua cor favorita:</label>
+                <input type="color" name="cor" id="icor" value="#ffffff">
+            </p>
+
+            <!-- Retorna um número -->
+            <p>
+                <label for="inivel">Nível de Satisfação:</label>
+                <input type="range" name="nivel" id="inivel" min="1" max="5" value="4" oninput="ivalor.innerHTML = Number(inivel.value)">
+                <output id="ivalor">4</output>
+            </p>
+
+            <p>
+                <label for="ifoto">Escolha uma foto para o seu perfil:</label>
+                <input type="file" name="foto" id="ifoto">
+            </p>
+        </fieldset>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>

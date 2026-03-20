@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Box 2</title>
+    <style>
+        body {
+            background-color: #1A29FF;
+        }
+
+        main {
+            background-color: white;
+            display: flex;
+            flex-flow: row wrap;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+
+        main > p {
+            background-color: rgb(255, 255, 85);
+            padding: 15px 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #03103B;
+            text-align: center;
+            border: 2px solid #03103B;
+            border-radius: 10px;
+            flex: 0 1 200px
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <p>a</p>
+        <p style="flex-grow: 2;">b</p>
+        <p style="flex-grow: 1;">c</p>
+    </main>
+</body>
+
+</html>

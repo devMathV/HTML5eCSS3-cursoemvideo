@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout 2</title>
+    <style>
+        #container {
+            display: grid;
+            width: 400px;
+            height: 300px;
+            grid-template: repeat(3, 1fr) / repeat(4, 1fr);
+            gap: 5px;
+        }
+
+        #box1 {
+            background-color: lightgray;
+            border: 2px solid black;
+            grid-area: 1 / 1 / span 1 / span 4;
+        }
+
+        #box2 {
+            background-color: lightcyan;
+            border: 2px solid black;
+            grid-area: 2 / 1 / span 2 / span 2;
+        }
+
+        #box3 {
+            background-color: lightyellow;
+            border: 2px solid black;
+            grid-area: 2 / 3 / span 2 / span 2;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="box1">A</div>
+        <div id="box2">B</div>
+        <div id="box3">C</div>
+    </div>
+</body>
+</html>

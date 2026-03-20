@@ -1,0 +1,29 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+img {
+    width: 100vw;
+}
+
+a#botao {
+    display: block;
+    color: white;
+    background-color: red;
+    width: 85vw;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    position: sticky;
+    bottom: 0px;
+}
+
+a#botao:hover {
+    background-color: rgb(155, 0, 0);
+}

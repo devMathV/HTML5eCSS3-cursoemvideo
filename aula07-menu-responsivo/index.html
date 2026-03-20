@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/mobile-first.css">
+    <link rel="stylesheet" href="styles/media-query.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <title>Site com menu Hamburguinho</title>
+</head>
+<body onresize="mudouTamanho()">
+    <header>
+        <h1>Meu Site Legal</h1>
+        <i id="icon-menu" class="material-icons" onclick="clickMenu()">menu</i>
+        <menu id="itensMenu">
+            <ul>
+                <li><a href="#">Opção 1</a></li>
+                <li><a href="#">Opção 2</a></li>
+                <li><a href="#">Opção 3</a></li>
+                <li><a href="#">Opção 4</a></li>
+                <li><a href="#">Opção 5</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h2>Testando Media Queries</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vitae officiis eveniet officia. Odio sequi eligendi eius, tempora excepturi cupiditate vitae perspiciatis, odit, officia id nulla laborum consequuntur eaque hic. Accusantium? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga earum minus nesciunt dolor accusantium delectus, eveniet debitis iure incidunt quae consequuntur optio adipisci nihil architecto vitae deserunt! Enim, ratione necessitatibus!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vitae officiis eveniet officia. Odio sequi eligendi eius, tempora excepturi cupiditate vitae perspiciatis, odit, officia id nulla laborum consequuntur eaque hic. Accusantium? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga earum minus nesciunt dolor accusantium delectus, eveniet debitis iure incidunt quae consequuntur optio adipisci nihil architecto vitae deserunt! Enim, ratione necessitatibus!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vitae officiis eveniet officia. Odio sequi eligendi eius, tempora excepturi cupiditate vitae perspiciatis, odit, officia id nulla laborum consequuntur eaque hic. Accusantium? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga earum minus nesciunt dolor accusantium delectus, eveniet debitis iure incidunt quae consequuntur optio adipisci nihil architecto vitae deserunt! Enim, ratione necessitatibus!</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vitae officiis eveniet officia. Odio sequi eligendi eius, tempora excepturi cupiditate vitae perspiciatis, odit, officia id nulla laborum consequuntur eaque hic. Accusantium? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga earum minus nesciunt dolor accusantium delectus, eveniet debitis iure incidunt quae consequuntur optio adipisci nihil architecto vitae deserunt! Enim, ratione necessitatibus!</p>
+        </article>
+    </main>
+    <script>
+        function mudouTamanho() {
+            if (window.innerWidth >= 650) {
+                itensMenu.style.display = 'block'
+            } else {
+                itensMenu.style.display = 'none'
+            }
+        }
+
+        function clickMenu() {
+            if (itensMenu.style.display == 'block') {
+                itensMenu.style.display = 'none'
+            } else {
+                itensMenu.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+</html>

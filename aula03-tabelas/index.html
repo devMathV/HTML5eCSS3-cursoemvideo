@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 400px;
+            vertical-align: bottom; /* top, middle e bottom */
+            position: relative;
+        }
+
+        caption {
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        thead, tfoot {
+            background-color: rgb(56, 56, 56);
+            color: white;
+        }
+
+        thead > tr > th {
+            position: sticky;
+            top: -1px;
+            background-color: rgb(56, 56, 56);
+        }
+
+        tbody > tr:nth-child(even) {
+            background-color: lightgray;
+        }
+
+        td.numero {
+            text-align: right;
+        }
+
+        td.por {
+            text-align: center;
+        }
+
+        td, th {
+            padding: 8px;
+            border: 1px solid black;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <table>
+        <caption>População dos Estados</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col">População</th>
+                <th scope="col">% da População</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+            <tr>
+                <td>Pernambuco</td>
+                <td class="numero">9.557.071</td>
+                <td class="por">4,5%</td>
+            </tr>
+            <tr>
+                <td>Sergipe</td>
+                <td class="numero">2.298.696</td>
+                <td class="por">1.1%</td>
+            </tr>
+        <tfoot>
+            <tr>
+                <th scope="row">Total</th>
+                <td class="numero"><strong>11.855.767</strong></td>
+                <td class="por"><strong>5.5%</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+    <p style="font-size: 4em;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, eligendi eum! Quasi, facere fuga laudantium, aperiam, obcaecati laboriosam architecto explicabo ipsam repellendus beatae corporis quaerat totam repellat consequatur unde itaque.</p>
+    <p style="font-size: 4em;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, eligendi eum! Quasi, facere fuga laudantium, aperiam, obcaecati laboriosam architecto explicabo ipsam repellendus beatae corporis quaerat totam repellat consequatur unde itaque.</p>
+</body>
+</html>

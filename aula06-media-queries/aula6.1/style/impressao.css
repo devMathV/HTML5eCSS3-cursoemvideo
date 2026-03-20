@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+/* Estilo para impressão */
+
+body {
+    font-size: 1.5em;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+menu {
+    display: none;
+}
+
+article::after {
+    margin: 0;
+}
